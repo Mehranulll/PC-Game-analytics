@@ -1,0 +1,1567 @@
+{
+  "schema_version": 2,
+  "launchers": [
+    "steam.exe",
+    "steamwebhelper.exe",
+    "epicgameslauncher.exe",
+    "riotclientservices.exe",
+    "riotclientux.exe",
+    "battlenet.exe",
+    "battle.net.exe",
+    "ea desktop.exe",
+    "eadesktop.exe",
+    "eabackgroundservice.exe",
+    "origin.exe",
+    "ubisoftconnect.exe",
+    "upc.exe",
+    "galaxyclient.exe",
+    "playnite.desktopapp.exe",
+    "xboxapp.exe",
+    "gamingservices.exe",
+    "heroic.exe",
+    "lutris.exe",
+    "itch.exe"
+  ],
+  "games": {
+    "cs2.exe": {
+      "name": "Counter-Strike 2",
+      "platform": "Steam"
+    },
+    "csgo.exe": {
+      "name": "Counter-Strike: Global Offensive",
+      "platform": "Steam"
+    },
+    "dota2.exe": {
+      "name": "Dota 2",
+      "platform": "Steam"
+    },
+    "hl2.exe": {
+      "name": "Half-Life 2 / Source Game",
+      "platform": "Steam"
+    },
+    "portal2.exe": {
+      "name": "Portal 2",
+      "platform": "Steam"
+    },
+    "tf_win64.exe": {
+      "name": "Team Fortress 2",
+      "platform": "Steam"
+    },
+    "left4dead2.exe": {
+      "name": "Left 4 Dead 2",
+      "platform": "Steam"
+    },
+    "eldenring.exe": {
+      "name": "Elden Ring",
+      "platform": "Steam"
+    },
+    "sekiro.exe": {
+      "name": "Sekiro: Shadows Die Twice",
+      "platform": "Steam"
+    },
+    "darksoulsiii.exe": {
+      "name": "Dark Souls III",
+      "platform": "Steam"
+    },
+    "armoredcore6.exe": {
+      "name": "Armored Core VI",
+      "platform": "Steam"
+    },
+    "cyberpunk2077.exe": {
+      "name": "Cyberpunk 2077",
+      "platform": "Steam"
+    },
+    "witcher3.exe": {
+      "name": "The Witcher 3: Wild Hunt",
+      "platform": "Steam"
+    },
+    "bg3.exe": {
+      "name": "Baldur's Gate 3",
+      "platform": "Steam"
+    },
+    "bg3_dx11.exe": {
+      "name": "Baldur's Gate 3",
+      "platform": "Steam"
+    },
+    "rdr2.exe": {
+      "name": "Red Dead Redemption 2",
+      "platform": "Steam"
+    },
+    "gta5.exe": {
+      "name": "Grand Theft Auto V",
+      "platform": "Steam"
+    },
+    "gta5_enhanced.exe": {
+      "name": "Grand Theft Auto V Enhanced",
+      "platform": "Steam"
+    },
+    "starfield.exe": {
+      "name": "Starfield",
+      "platform": "Steam"
+    },
+    "skyrimse.exe": {
+      "name": "Skyrim Special Edition",
+      "platform": "Steam"
+    },
+    "fallout4.exe": {
+      "name": "Fallout 4",
+      "platform": "Steam"
+    },
+    "monsterhunterworld.exe": {
+      "name": "Monster Hunter: World",
+      "platform": "Steam"
+    },
+    "monsterhunterrise.exe": {
+      "name": "Monster Hunter Rise",
+      "platform": "Steam"
+    },
+    "monsterhunterwilds.exe": {
+      "name": "Monster Hunter Wilds",
+      "platform": "Steam"
+    },
+    "helldivers2.exe": {
+      "name": "Helldivers 2",
+      "platform": "Steam"
+    },
+    "palworld-win64-shipping.exe": {
+      "name": "Palworld",
+      "platform": "Steam"
+    },
+    "valheim.exe": {
+      "name": "Valheim",
+      "platform": "Steam"
+    },
+    "terraria.exe": {
+      "name": "Terraria",
+      "platform": "Steam"
+    },
+    "stardew valley.exe": {
+      "name": "Stardew Valley",
+      "platform": "Steam"
+    },
+    "hades.exe": {
+      "name": "Hades",
+      "platform": "Steam"
+    },
+    "hades2.exe": {
+      "name": "Hades II",
+      "platform": "Steam"
+    },
+    "hollow_knight.exe": {
+      "name": "Hollow Knight",
+      "platform": "Steam"
+    },
+    "celeste.exe": {
+      "name": "Celeste",
+      "platform": "Steam"
+    },
+    "deadcells.exe": {
+      "name": "Dead Cells",
+      "platform": "Steam"
+    },
+    "slaythespire.exe": {
+      "name": "Slay the Spire",
+      "platform": "Steam"
+    },
+    "balatro.exe": {
+      "name": "Balatro",
+      "platform": "Steam"
+    },
+    "factorio.exe": {
+      "name": "Factorio",
+      "platform": "Steam"
+    },
+    "rimworldwin64.exe": {
+      "name": "RimWorld",
+      "platform": "Steam"
+    },
+    "civilizationvi.exe": {
+      "name": "Civilization VI",
+      "platform": "Steam"
+    },
+    "civilizationvi_dx12.exe": {
+      "name": "Civilization VI",
+      "platform": "Steam"
+    },
+    "civilizationvii_win64_dx12_finalrelease.exe": {
+      "name": "Civilization VII",
+      "platform": "Steam"
+    },
+    "stellaris.exe": {
+      "name": "Stellaris",
+      "platform": "Steam"
+    },
+    "hoi4.exe": {
+      "name": "Hearts of Iron IV",
+      "platform": "Steam"
+    },
+    "eu4.exe": {
+      "name": "Europa Universalis IV",
+      "platform": "Steam"
+    },
+    "ck3.exe": {
+      "name": "Crusader Kings III",
+      "platform": "Steam"
+    },
+    "cities.exe": {
+      "name": "Cities: Skylines",
+      "platform": "Steam"
+    },
+    "cities2.exe": {
+      "name": "Cities: Skylines II",
+      "platform": "Steam"
+    },
+    "rustclient.exe": {
+      "name": "Rust",
+      "platform": "Steam"
+    },
+    "tslgame.exe": {
+      "name": "PUBG: Battlegrounds",
+      "platform": "Steam"
+    },
+    "r5apex.exe": {
+      "name": "Apex Legends",
+      "platform": "Steam"
+    },
+    "r5apex_dx12.exe": {
+      "name": "Apex Legends",
+      "platform": "Steam"
+    },
+    "destiny2.exe": {
+      "name": "Destiny 2",
+      "platform": "Steam"
+    },
+    "warframe.x64.exe": {
+      "name": "Warframe",
+      "platform": "Steam"
+    },
+    "pathofexile.exe": {
+      "name": "Path of Exile",
+      "platform": "Steam"
+    },
+    "pathofexile_x64.exe": {
+      "name": "Path of Exile",
+      "platform": "Steam"
+    },
+    "pathofexilesteam.exe": {
+      "name": "Path of Exile",
+      "platform": "Steam"
+    },
+    "pathofexile2.exe": {
+      "name": "Path of Exile 2",
+      "platform": "Steam"
+    },
+    "pathofexile2steam.exe": {
+      "name": "Path of Exile 2",
+      "platform": "Steam"
+    },
+    "blackmythwukong-win64-shipping.exe": {
+      "name": "Black Myth: Wukong",
+      "platform": "Steam"
+    },
+    "b1-win64-shipping.exe": {
+      "name": "Black Myth: Wukong",
+      "platform": "Steam"
+    },
+    "hogwartslegacy.exe": {
+      "name": "Hogwarts Legacy",
+      "platform": "Steam"
+    },
+    "re2.exe": {
+      "name": "Resident Evil 2",
+      "platform": "Steam"
+    },
+    "re4.exe": {
+      "name": "Resident Evil 4",
+      "platform": "Steam"
+    },
+    "re8.exe": {
+      "name": "Resident Evil Village",
+      "platform": "Steam"
+    },
+    "deathstranding.exe": {
+      "name": "Death Stranding",
+      "platform": "Steam"
+    },
+    "gow.exe": {
+      "name": "God of War",
+      "platform": "Steam"
+    },
+    "gowr.exe": {
+      "name": "God of War Ragnarök",
+      "platform": "Steam"
+    },
+    "tlou-i.exe": {
+      "name": "The Last of Us Part I",
+      "platform": "Steam"
+    },
+    "horizonzerodawn.exe": {
+      "name": "Horizon Zero Dawn",
+      "platform": "Steam"
+    },
+    "horizonforbiddenwest.exe": {
+      "name": "Horizon Forbidden West",
+      "platform": "Steam"
+    },
+    "ghostoftsushima.exe": {
+      "name": "Ghost of Tsushima",
+      "platform": "Steam"
+    },
+    "spider-man.exe": {
+      "name": "Marvel's Spider-Man Remastered",
+      "platform": "Steam"
+    },
+    "subnautica.exe": {
+      "name": "Subnautica",
+      "platform": "Steam"
+    },
+    "no man's sky.exe": {
+      "name": "No Man's Sky",
+      "platform": "Steam"
+    },
+    "nms.exe": {
+      "name": "No Man's Sky",
+      "platform": "Steam"
+    },
+    "deep rock galactic.exe": {
+      "name": "Deep Rock Galactic",
+      "platform": "Steam"
+    },
+    "fsd-win64-shipping.exe": {
+      "name": "Deep Rock Galactic",
+      "platform": "Steam"
+    },
+    "phasmophobia.exe": {
+      "name": "Phasmophobia",
+      "platform": "Steam"
+    },
+    "lethal company.exe": {
+      "name": "Lethal Company",
+      "platform": "Steam"
+    },
+    "among us.exe": {
+      "name": "Among Us",
+      "platform": "Steam"
+    },
+    "deadbydaylight-win64-shipping.exe": {
+      "name": "Dead by Daylight",
+      "platform": "Steam"
+    },
+    "payday2_win32_release.exe": {
+      "name": "PAYDAY 2",
+      "platform": "Steam"
+    },
+    "payday3client-win64-shipping.exe": {
+      "name": "PAYDAY 3",
+      "platform": "Steam"
+    },
+    "arkascended.exe": {
+      "name": "ARK: Survival Ascended",
+      "platform": "Steam"
+    },
+    "shootergame.exe": {
+      "name": "ARK: Survival Evolved",
+      "platform": "Steam"
+    },
+    "dayz_x64.exe": {
+      "name": "DayZ",
+      "platform": "Steam"
+    },
+    "tarkov.exe": {
+      "name": "Escape from Tarkov",
+      "platform": "Standalone"
+    },
+    "escapefromtarkov.exe": {
+      "name": "Escape from Tarkov",
+      "platform": "Standalone"
+    },
+    "satisfactory.exe": {
+      "name": "Satisfactory",
+      "platform": "Steam"
+    },
+    "factorygame-win64-shipping.exe": {
+      "name": "Satisfactory",
+      "platform": "Steam"
+    },
+    "factorygamesteam-win64-shipping.exe": {
+      "name": "Satisfactory",
+      "platform": "Steam"
+    },
+    "eurotrucks2.exe": {
+      "name": "Euro Truck Simulator 2",
+      "platform": "Steam"
+    },
+    "amtrucks.exe": {
+      "name": "American Truck Simulator",
+      "platform": "Steam"
+    },
+    "assetto corsa.exe": {
+      "name": "Assetto Corsa",
+      "platform": "Steam"
+    },
+    "acs.exe": {
+      "name": "Assetto Corsa",
+      "platform": "Steam"
+    },
+    "ac2-win64-shipping.exe": {
+      "name": "Assetto Corsa Competizione",
+      "platform": "Steam"
+    },
+    "dirt rally 2.0.exe": {
+      "name": "DiRT Rally 2.0",
+      "platform": "Steam"
+    },
+    "dirtrally2.exe": {
+      "name": "DiRT Rally 2.0",
+      "platform": "Steam"
+    },
+    "f1_24.exe": {
+      "name": "F1 24",
+      "platform": "EA"
+    },
+    "f1_23.exe": {
+      "name": "F1 23",
+      "platform": "EA"
+    },
+    "beamng.drive.x64.exe": {
+      "name": "BeamNG.drive",
+      "platform": "Steam"
+    },
+    "iracingsim64dx11.exe": {
+      "name": "iRacing",
+      "platform": "Standalone"
+    },
+    "marvelrivals-win64-shipping.exe": {
+      "name": "Marvel Rivals",
+      "platform": "Steam"
+    },
+    "fortniteclient-win64-shipping.exe": {
+      "name": "Fortnite",
+      "platform": "Epic Games"
+    },
+    "rocketleague.exe": {
+      "name": "Rocket League",
+      "platform": "Epic Games"
+    },
+    "fallguys_client_game.exe": {
+      "name": "Fall Guys",
+      "platform": "Epic Games"
+    },
+    "alanwake2.exe": {
+      "name": "Alan Wake 2",
+      "platform": "Epic Games"
+    },
+    "control_dx12.exe": {
+      "name": "Control",
+      "platform": "Epic Games"
+    },
+    "hitman3.exe": {
+      "name": "HITMAN World of Assassination",
+      "platform": "Epic Games"
+    },
+    "borderlands3.exe": {
+      "name": "Borderlands 3",
+      "platform": "Epic Games"
+    },
+    "valorant-win64-shipping.exe": {
+      "name": "VALORANT",
+      "platform": "Riot Games"
+    },
+    "valorant.exe": {
+      "name": "VALORANT",
+      "platform": "Riot Games"
+    },
+    "league of legends.exe": {
+      "name": "League of Legends",
+      "platform": "Riot Games"
+    },
+    "tft.exe": {
+      "name": "Teamfight Tactics",
+      "platform": "Riot Games"
+    },
+    "minecraft.windows.exe": {
+      "name": "Minecraft Bedrock",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "forzahorizon5.exe": {
+      "name": "Forza Horizon 5",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "forzamotorsport.exe": {
+      "name": "Forza Motorsport",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "haloinfinite.exe": {
+      "name": "Halo Infinite",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "flightsimulator.exe": {
+      "name": "Microsoft Flight Simulator",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "flightsimulator2024.exe": {
+      "name": "Microsoft Flight Simulator 2024",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "seaofthieves.exe": {
+      "name": "Sea of Thieves",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "sotgame.exe": {
+      "name": "Sea of Thieves",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "aoe4.exe": {
+      "name": "Age of Empires IV",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "reliccardinal.exe": {
+      "name": "Age of Empires IV",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "aoe2de_s.exe": {
+      "name": "Age of Empires II: DE",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "groundbranch.exe": {
+      "name": "Ground Branch",
+      "platform": "Steam"
+    },
+    "fc25.exe": {
+      "name": "EA SPORTS FC 25",
+      "platform": "EA"
+    },
+    "fc24.exe": {
+      "name": "EA SPORTS FC 24",
+      "platform": "EA"
+    },
+    "fifa23.exe": {
+      "name": "FIFA 23",
+      "platform": "EA"
+    },
+    "bf2042.exe": {
+      "name": "Battlefield 2042",
+      "platform": "EA"
+    },
+    "bfv.exe": {
+      "name": "Battlefield V",
+      "platform": "EA"
+    },
+    "bf1.exe": {
+      "name": "Battlefield 1",
+      "platform": "EA"
+    },
+    "bf4.exe": {
+      "name": "Battlefield 4",
+      "platform": "EA"
+    },
+    "ts4_x64.exe": {
+      "name": "The Sims 4",
+      "platform": "EA"
+    },
+    "starwarsjedisurvivor.exe": {
+      "name": "Star Wars Jedi: Survivor",
+      "platform": "EA"
+    },
+    "jedifallenorder.exe": {
+      "name": "Star Wars Jedi: Fallen Order",
+      "platform": "EA"
+    },
+    "needforspeedunbound.exe": {
+      "name": "Need for Speed Unbound",
+      "platform": "EA"
+    },
+    "masseffectlegendaryedition.exe": {
+      "name": "Mass Effect Legendary Edition",
+      "platform": "EA"
+    },
+    "ittakestwo.exe": {
+      "name": "It Takes Two",
+      "platform": "EA"
+    },
+    "rainbowsix.exe": {
+      "name": "Rainbow Six Siege",
+      "platform": "Ubisoft"
+    },
+    "rainbowsix_vulkan.exe": {
+      "name": "Rainbow Six Siege",
+      "platform": "Ubisoft"
+    },
+    "rainbowsix_be.exe": {
+      "name": "Rainbow Six Siege",
+      "platform": "Ubisoft"
+    },
+    "acvalhalla.exe": {
+      "name": "Assassin's Creed Valhalla",
+      "platform": "Ubisoft"
+    },
+    "acodyssey.exe": {
+      "name": "Assassin's Creed Odyssey",
+      "platform": "Ubisoft"
+    },
+    "acmirage.exe": {
+      "name": "Assassin's Creed Mirage",
+      "platform": "Ubisoft"
+    },
+    "acshadows.exe": {
+      "name": "Assassin's Creed Shadows",
+      "platform": "Ubisoft"
+    },
+    "farcry6.exe": {
+      "name": "Far Cry 6",
+      "platform": "Ubisoft"
+    },
+    "farcry5.exe": {
+      "name": "Far Cry 5",
+      "platform": "Ubisoft"
+    },
+    "thedivision2.exe": {
+      "name": "The Division 2",
+      "platform": "Ubisoft"
+    },
+    "anno1800.exe": {
+      "name": "Anno 1800",
+      "platform": "Ubisoft"
+    },
+    "thecrewmotorfest.exe": {
+      "name": "The Crew Motorfest",
+      "platform": "Ubisoft"
+    },
+    "overwatch.exe": {
+      "name": "Overwatch 2",
+      "platform": "Battle.net"
+    },
+    "wow.exe": {
+      "name": "World of Warcraft",
+      "platform": "Battle.net"
+    },
+    "wowclassic.exe": {
+      "name": "World of Warcraft Classic",
+      "platform": "Battle.net"
+    },
+    "diablo iv.exe": {
+      "name": "Diablo IV",
+      "platform": "Battle.net"
+    },
+    "diablo iii64.exe": {
+      "name": "Diablo III",
+      "platform": "Battle.net"
+    },
+    "hearthstone.exe": {
+      "name": "Hearthstone",
+      "platform": "Battle.net"
+    },
+    "sc2_x64.exe": {
+      "name": "StarCraft II",
+      "platform": "Battle.net"
+    },
+    "cod.exe": {
+      "name": "Call of Duty",
+      "platform": "Battle.net"
+    },
+    "modernwarfare.exe": {
+      "name": "Call of Duty: Modern Warfare",
+      "platform": "Battle.net"
+    },
+    "genshinimpact.exe": {
+      "name": "Genshin Impact",
+      "platform": "Standalone"
+    },
+    "starrail.exe": {
+      "name": "Honkai: Star Rail",
+      "platform": "Standalone"
+    },
+    "zenlesszonezero.exe": {
+      "name": "Zenless Zone Zero",
+      "platform": "Standalone"
+    },
+    "robloxplayerbeta.exe": {
+      "name": "Roblox",
+      "platform": "Standalone"
+    },
+    "osu!.exe": {
+      "name": "osu!",
+      "platform": "Standalone"
+    },
+    "warthunder.exe": {
+      "name": "War Thunder",
+      "platform": "Standalone"
+    },
+    "aces.exe": {
+      "name": "War Thunder",
+      "platform": "Standalone"
+    },
+    "worldoftanks.exe": {
+      "name": "World of Tanks",
+      "platform": "Standalone"
+    },
+    "worldofwarships64.exe": {
+      "name": "World of Warships",
+      "platform": "Standalone"
+    },
+    "dcs.exe": {
+      "name": "DCS World",
+      "platform": "Standalone"
+    },
+    "trackmania.exe": {
+      "name": "Trackmania",
+      "platform": "Ubisoft"
+    },
+    "retroarch.exe": {
+      "name": "RetroArch",
+      "platform": "Emulator"
+    },
+    "pcsx2-qt.exe": {
+      "name": "PCSX2 (PS2)",
+      "platform": "Emulator"
+    },
+    "pcsx2.exe": {
+      "name": "PCSX2 (PS2)",
+      "platform": "Emulator"
+    },
+    "rpcs3.exe": {
+      "name": "RPCS3 (PS3)",
+      "platform": "Emulator"
+    },
+    "dolphin.exe": {
+      "name": "Dolphin (GC/Wii)",
+      "platform": "Emulator"
+    },
+    "cemu.exe": {
+      "name": "Cemu (Wii U)",
+      "platform": "Emulator"
+    },
+    "ryujinx.exe": {
+      "name": "Ryujinx (Switch)",
+      "platform": "Emulator"
+    },
+    "yuzu.exe": {
+      "name": "Yuzu (Switch)",
+      "platform": "Emulator"
+    },
+    "citra-qt.exe": {
+      "name": "Citra (3DS)",
+      "platform": "Emulator"
+    },
+    "ppssppwindows64.exe": {
+      "name": "PPSSPP (PSP)",
+      "platform": "Emulator"
+    },
+    "ppssppwindows.exe": {
+      "name": "PPSSPP (PSP)",
+      "platform": "Emulator"
+    },
+    "duckstation-qt-x64-releaseltcg.exe": {
+      "name": "DuckStation (PS1)",
+      "platform": "Emulator"
+    },
+    "mgba.exe": {
+      "name": "mGBA (GBA)",
+      "platform": "Emulator"
+    },
+    "melonds.exe": {
+      "name": "melonDS (DS)",
+      "platform": "Emulator"
+    },
+    "xenia.exe": {
+      "name": "Xenia (Xbox 360)",
+      "platform": "Emulator"
+    },
+    "xenia_canary.exe": {
+      "name": "Xenia Canary (Xbox 360)",
+      "platform": "Emulator"
+    },
+    "forzahorizon4.exe": {
+      "name": "Forza Horizon 4",
+      "platform": "Xbox / Microsoft Store"
+    },
+    "f1_25.exe": {
+      "name": "F1 25",
+      "platform": "EA"
+    },
+    "f1_22.exe": {
+      "name": "F1 22",
+      "platform": "EA"
+    },
+    "f1_2021.exe": {
+      "name": "F1 2021",
+      "platform": "EA"
+    },
+    "f1_2020.exe": {
+      "name": "F1 2020",
+      "platform": "EA"
+    },
+    "f1_2019.exe": {
+      "name": "F1 2019",
+      "platform": "EA"
+    },
+    "needforspeedheat.exe": {
+      "name": "Need for Speed Heat",
+      "platform": "EA"
+    },
+    "needforspeedpayback.exe": {
+      "name": "Need for Speed Payback",
+      "platform": "EA"
+    },
+    "needforspeed.exe": {
+      "name": "Need for Speed (2015)",
+      "platform": "EA"
+    },
+    "nfs16.exe": {
+      "name": "Need for Speed (2015)",
+      "platform": "EA"
+    },
+    "nfs14.exe": {
+      "name": "Need for Speed Rivals",
+      "platform": "EA"
+    },
+    "nfs13.exe": {
+      "name": "Need for Speed: Most Wanted (2012)",
+      "platform": "EA"
+    },
+    "speed.exe": {
+      "name": "Need for Speed: Most Wanted (2005)",
+      "platform": "Standalone"
+    },
+    "speed2.exe": {
+      "name": "Need for Speed: Underground 2",
+      "platform": "Standalone"
+    },
+    "wrc.exe": {
+      "name": "EA SPORTS WRC",
+      "platform": "EA"
+    },
+    "wrc10.exe": {
+      "name": "WRC 10",
+      "platform": "Steam"
+    },
+    "wrcg.exe": {
+      "name": "WRC Generations",
+      "platform": "Steam"
+    },
+    "richardburnsrally.exe": {
+      "name": "Richard Burns Rally",
+      "platform": "Standalone"
+    },
+    "richardburnsrally_sse.exe": {
+      "name": "Richard Burns Rally (RSF/SSE)",
+      "platform": "Standalone"
+    },
+    "assettocorsaevo.exe": {
+      "name": "Assetto Corsa EVO",
+      "platform": "Steam"
+    },
+    "automobilista2.exe": {
+      "name": "Automobilista 2",
+      "platform": "Steam"
+    },
+    "ams2avx.exe": {
+      "name": "Automobilista 2",
+      "platform": "Steam"
+    },
+    "rfactor2.exe": {
+      "name": "rFactor 2",
+      "platform": "Steam"
+    },
+    "lemansultimate.exe": {
+      "name": "Le Mans Ultimate",
+      "platform": "Steam"
+    },
+    "pcars2.exe": {
+      "name": "Project CARS 2",
+      "platform": "Steam"
+    },
+    "pcars2avx.exe": {
+      "name": "Project CARS 2",
+      "platform": "Steam"
+    },
+    "pcars3.exe": {
+      "name": "Project CARS 3",
+      "platform": "Steam"
+    },
+    "pcars64.exe": {
+      "name": "Project CARS",
+      "platform": "Steam"
+    },
+    "dirt5.exe": {
+      "name": "DiRT 5",
+      "platform": "Steam"
+    },
+    "dirt4.exe": {
+      "name": "DiRT 4",
+      "platform": "Steam"
+    },
+    "drt.exe": {
+      "name": "DiRT Rally",
+      "platform": "Steam"
+    },
+    "gridlegends.exe": {
+      "name": "GRID Legends",
+      "platform": "EA"
+    },
+    "grid2.exe": {
+      "name": "GRID 2",
+      "platform": "Steam"
+    },
+    "thecrew2.exe": {
+      "name": "The Crew 2",
+      "platform": "Ubisoft"
+    },
+    "carxdriftracingonline.exe": {
+      "name": "CarX Drift Racing Online",
+      "platform": "Steam"
+    },
+    "drift racing online.exe": {
+      "name": "CarX Drift Racing Online",
+      "platform": "Steam"
+    },
+    "drift21.exe": {
+      "name": "DRIFT21",
+      "platform": "Steam"
+    },
+    "wreckfest.exe": {
+      "name": "Wreckfest",
+      "platform": "Steam"
+    },
+    "wreckfest_x64.exe": {
+      "name": "Wreckfest",
+      "platform": "Steam"
+    },
+    "wreckfest2.exe": {
+      "name": "Wreckfest 2",
+      "platform": "Steam"
+    },
+    "artofrally.exe": {
+      "name": "art of rally",
+      "platform": "Steam"
+    },
+    "art of rally.exe": {
+      "name": "art of rally",
+      "platform": "Steam"
+    },
+    "circuitsuperstars.exe": {
+      "name": "Circuit Superstars",
+      "platform": "Steam"
+    },
+    "inertialdrift.exe": {
+      "name": "Inertial Drift",
+      "platform": "Steam"
+    },
+    "snowrunner.exe": {
+      "name": "SnowRunner",
+      "platform": "Steam"
+    },
+    "expeditions.exe": {
+      "name": "Expeditions: A MudRunner Game",
+      "platform": "Steam"
+    },
+    "mudrunner.exe": {
+      "name": "MudRunner",
+      "platform": "Steam"
+    },
+    "spintires.exe": {
+      "name": "Spintires",
+      "platform": "Steam"
+    },
+    "burnoutparadise.exe": {
+      "name": "Burnout Paradise Remastered",
+      "platform": "EA"
+    },
+    "flatout2.exe": {
+      "name": "FlatOut 2",
+      "platform": "Steam"
+    },
+    "raceroom.exe": {
+      "name": "RaceRoom Racing Experience",
+      "platform": "Steam"
+    },
+    "rrre64.exe": {
+      "name": "RaceRoom Racing Experience",
+      "platform": "Steam"
+    },
+    "liveforspeed.exe": {
+      "name": "Live for Speed",
+      "platform": "Standalone"
+    },
+    "lfs.exe": {
+      "name": "Live for Speed",
+      "platform": "Standalone"
+    },
+    "tdu3.exe": {
+      "name": "Test Drive Unlimited Solar Crown",
+      "platform": "Steam"
+    },
+    "ride5-win64-shipping.exe": {
+      "name": "RIDE 5",
+      "platform": "Steam"
+    },
+    "motogp24-win64-shipping.exe": {
+      "name": "MotoGP 24",
+      "platform": "Steam"
+    },
+    "mx bikes.exe": {
+      "name": "MX Bikes",
+      "platform": "Steam"
+    },
+    "mxbikes.exe": {
+      "name": "MX Bikes",
+      "platform": "Steam"
+    },
+    "beamng.drive.exe": {
+      "name": "BeamNG.drive",
+      "platform": "Steam"
+    },
+    "initialdrift.exe": {
+      "name": "Initial Drift Online",
+      "platform": "Steam"
+    },
+    "tokyoxtremeracer.exe": {
+      "name": "Tokyo Xtreme Racer",
+      "platform": "Steam"
+    },
+    "nightrunnersprologue.exe": {
+      "name": "NIGHT-RUNNERS PROLOGUE",
+      "platform": "Steam"
+    },
+    "hotwheelsunleashed2-win64-shipping.exe": {
+      "name": "Hot Wheels Unleashed 2",
+      "platform": "Steam"
+    },
+    "jdm.exe": {
+      "name": "JDM: Japanese Drift Master",
+      "platform": "Steam"
+    },
+    "pacificdrive-win64-shipping.exe": {
+      "name": "Pacific Drive",
+      "platform": "Steam"
+    },
+    "undertale.exe": {
+      "name": "Undertale",
+      "platform": "Steam"
+    },
+    "deltarune.exe": {
+      "name": "Deltarune",
+      "platform": "Steam"
+    },
+    "cuphead.exe": {
+      "name": "Cuphead",
+      "platform": "Steam"
+    },
+    "oriandthewillofthewisps.exe": {
+      "name": "Ori and the Will of the Wisps",
+      "platform": "Steam"
+    },
+    "oriwotw.exe": {
+      "name": "Ori and the Will of the Wisps",
+      "platform": "Steam"
+    },
+    "ori.exe": {
+      "name": "Ori and the Blind Forest",
+      "platform": "Steam"
+    },
+    "oride.exe": {
+      "name": "Ori and the Blind Forest: DE",
+      "platform": "Steam"
+    },
+    "outerwilds.exe": {
+      "name": "Outer Wilds",
+      "platform": "Steam"
+    },
+    "disco elysium.exe": {
+      "name": "Disco Elysium",
+      "platform": "Steam"
+    },
+    "returnoftheobradinn.exe": {
+      "name": "Return of the Obra Dinn",
+      "platform": "Steam"
+    },
+    "papersplease.exe": {
+      "name": "Papers, Please",
+      "platform": "Steam"
+    },
+    "bindingofisaac-repentance.exe": {
+      "name": "The Binding of Isaac: Rebirth",
+      "platform": "Steam"
+    },
+    "isaac-ng.exe": {
+      "name": "The Binding of Isaac: Rebirth",
+      "platform": "Steam"
+    },
+    "enterthegungeon.exe": {
+      "name": "Enter the Gungeon",
+      "platform": "Steam"
+    },
+    "etg.exe": {
+      "name": "Enter the Gungeon",
+      "platform": "Steam"
+    },
+    "riskofrain.exe": {
+      "name": "Risk of Rain",
+      "platform": "Steam"
+    },
+    "riskofrain2.exe": {
+      "name": "Risk of Rain 2",
+      "platform": "Steam"
+    },
+    "riskofrainreturns.exe": {
+      "name": "Risk of Rain Returns",
+      "platform": "Steam"
+    },
+    "vampiresurvivors.exe": {
+      "name": "Vampire Survivors",
+      "platform": "Steam"
+    },
+    "brotato.exe": {
+      "name": "Brotato",
+      "platform": "Steam"
+    },
+    "dave the diver.exe": {
+      "name": "DAVE THE DIVER",
+      "platform": "Steam"
+    },
+    "davethediver.exe": {
+      "name": "DAVE THE DIVER",
+      "platform": "Steam"
+    },
+    "dredge.exe": {
+      "name": "DREDGE",
+      "platform": "Steam"
+    },
+    "tunic.exe": {
+      "name": "TUNIC",
+      "platform": "Steam"
+    },
+    "animalwell.exe": {
+      "name": "ANIMAL WELL",
+      "platform": "Steam"
+    },
+    "inscryption.exe": {
+      "name": "Inscryption",
+      "platform": "Steam"
+    },
+    "katana zero.exe": {
+      "name": "Katana ZERO",
+      "platform": "Steam"
+    },
+    "hotlinemiami.exe": {
+      "name": "Hotline Miami",
+      "platform": "Steam"
+    },
+    "hotlinemiami2.exe": {
+      "name": "Hotline Miami 2",
+      "platform": "Steam"
+    },
+    "ultrakill.exe": {
+      "name": "ULTRAKILL",
+      "platform": "Steam"
+    },
+    "silksong.exe": {
+      "name": "Hollow Knight: Silksong",
+      "platform": "Steam"
+    },
+    "blasphemous.exe": {
+      "name": "Blasphemous",
+      "platform": "Steam"
+    },
+    "blasphemous2.exe": {
+      "name": "Blasphemous 2",
+      "platform": "Steam"
+    },
+    "shovelknight.exe": {
+      "name": "Shovel Knight",
+      "platform": "Steam"
+    },
+    "rainworld.exe": {
+      "name": "Rain World",
+      "platform": "Steam"
+    },
+    "dontstarve_steam.exe": {
+      "name": "Don't Starve",
+      "platform": "Steam"
+    },
+    "dontstarve_steam_x64.exe": {
+      "name": "Don't Starve Together",
+      "platform": "Steam"
+    },
+    "oxygennotincluded.exe": {
+      "name": "Oxygen Not Included",
+      "platform": "Steam"
+    },
+    "projectzomboid64.exe": {
+      "name": "Project Zomboid",
+      "platform": "Steam"
+    },
+    "kenshi_x64.exe": {
+      "name": "Kenshi",
+      "platform": "Steam"
+    },
+    "barotrauma.exe": {
+      "name": "Barotrauma",
+      "platform": "Steam"
+    },
+    "ftlgame.exe": {
+      "name": "FTL: Faster Than Light",
+      "platform": "Steam"
+    },
+    "intothebreach.exe": {
+      "name": "Into the Breach",
+      "platform": "Steam"
+    },
+    "darkest.exe": {
+      "name": "Darkest Dungeon",
+      "platform": "Steam"
+    },
+    "darkest dungeon ii.exe": {
+      "name": "Darkest Dungeon II",
+      "platform": "Steam"
+    },
+    "fez.exe": {
+      "name": "FEZ",
+      "platform": "Steam"
+    },
+    "baba is you.exe": {
+      "name": "Baba Is You",
+      "platform": "Steam"
+    },
+    "baba_is_you.exe": {
+      "name": "Baba Is You",
+      "platform": "Steam"
+    },
+    "witness64_d3d11.exe": {
+      "name": "The Witness",
+      "platform": "Steam"
+    },
+    "talos.exe": {
+      "name": "The Talos Principle",
+      "platform": "Steam"
+    },
+    "portal.exe": {
+      "name": "Portal",
+      "platform": "Steam"
+    },
+    "superhot.exe": {
+      "name": "SUPERHOT",
+      "platform": "Steam"
+    },
+    "supermeatboy.exe": {
+      "name": "Super Meat Boy",
+      "platform": "Steam"
+    },
+    "geometrydash.exe": {
+      "name": "Geometry Dash",
+      "platform": "Steam"
+    },
+    "neonwhite.exe": {
+      "name": "Neon White",
+      "platform": "Steam"
+    },
+    "pizza tower.exe": {
+      "name": "Pizza Tower",
+      "platform": "Steam"
+    },
+    "pizzatower.exe": {
+      "name": "Pizza Tower",
+      "platform": "Steam"
+    },
+    "oneshot.exe": {
+      "name": "OneShot",
+      "platform": "Steam"
+    },
+    "omori.exe": {
+      "name": "OMORI",
+      "platform": "Steam"
+    },
+    "stardewmoddingapi.exe": {
+      "name": "Stardew Valley (SMAPI)",
+      "platform": "Steam"
+    },
+    "frostpunk.exe": {
+      "name": "Frostpunk",
+      "platform": "Steam"
+    },
+    "frostpunk2-win64-shipping.exe": {
+      "name": "Frostpunk 2",
+      "platform": "Steam"
+    },
+    "thiswarofmine.exe": {
+      "name": "This War of Mine",
+      "platform": "Steam"
+    },
+    "cult of the lamb.exe": {
+      "name": "Cult of the Lamb",
+      "platform": "Steam"
+    },
+    "cotl.exe": {
+      "name": "Cult of the Lamb",
+      "platform": "Steam"
+    },
+    "spiritfarer.exe": {
+      "name": "Spiritfarer",
+      "platform": "Steam"
+    },
+    "firewatch.exe": {
+      "name": "Firewatch",
+      "platform": "Steam"
+    },
+    "whatremainsofedithfinch.exe": {
+      "name": "What Remains of Edith Finch",
+      "platform": "Steam"
+    },
+    "nightinthewoods.exe": {
+      "name": "Night in the Woods",
+      "platform": "Steam"
+    },
+    "gris.exe": {
+      "name": "GRIS",
+      "platform": "Steam"
+    },
+    "journey.exe": {
+      "name": "Journey",
+      "platform": "Steam"
+    },
+    "abzu.exe": {
+      "name": "ABZÛ",
+      "platform": "Steam"
+    },
+    "sable.exe": {
+      "name": "Sable",
+      "platform": "Steam"
+    },
+    "stray.exe": {
+      "name": "Stray",
+      "platform": "Steam"
+    },
+    "signalis.exe": {
+      "name": "SIGNALIS",
+      "platform": "Steam"
+    },
+    "zero sievert.exe": {
+      "name": "ZERO Sievert",
+      "platform": "Steam"
+    },
+    "v rising.exe": {
+      "name": "V Rising",
+      "platform": "Steam"
+    },
+    "vrising.exe": {
+      "name": "V Rising",
+      "platform": "Steam"
+    },
+    "enshrouded.exe": {
+      "name": "Enshrouded",
+      "platform": "Steam"
+    },
+    "corekeeper.exe": {
+      "name": "Core Keeper",
+      "platform": "Steam"
+    },
+    "slime rancher.exe": {
+      "name": "Slime Rancher",
+      "platform": "Steam"
+    },
+    "slimerancher2.exe": {
+      "name": "Slime Rancher 2",
+      "platform": "Steam"
+    },
+    "subnauticazero.exe": {
+      "name": "Subnautica: Below Zero",
+      "platform": "Steam"
+    },
+    "thelongdark.exe": {
+      "name": "The Long Dark",
+      "platform": "Steam"
+    },
+    "tld.exe": {
+      "name": "The Long Dark",
+      "platform": "Steam"
+    },
+    "greenhell.exe": {
+      "name": "Green Hell",
+      "platform": "Steam"
+    },
+    "theforest.exe": {
+      "name": "The Forest",
+      "platform": "Steam"
+    },
+    "sonsoftheforest.exe": {
+      "name": "Sons Of The Forest",
+      "platform": "Steam"
+    },
+    "raft.exe": {
+      "name": "Raft",
+      "platform": "Steam"
+    },
+    "grounded.exe": {
+      "name": "Grounded",
+      "platform": "Steam"
+    },
+    "buckshot roulette.exe": {
+      "name": "Buckshot Roulette",
+      "platform": "Steam"
+    },
+    "content warning.exe": {
+      "name": "Content Warning",
+      "platform": "Steam"
+    },
+    "chants of sennaar.exe": {
+      "name": "Chants of Sennaar",
+      "platform": "Steam"
+    },
+    "bomb rush cyberfunk.exe": {
+      "name": "Bomb Rush Cyberfunk",
+      "platform": "Steam"
+    },
+    "nine sols.exe": {
+      "name": "Nine Sols",
+      "platform": "Steam"
+    },
+    "ninesols.exe": {
+      "name": "Nine Sols",
+      "platform": "Steam"
+    },
+    "noita.exe": {
+      "name": "Noita",
+      "platform": "Steam"
+    },
+    "crosscode.exe": {
+      "name": "CrossCode",
+      "platform": "Steam"
+    },
+    "hyperlightdrifter.exe": {
+      "name": "Hyper Light Drifter",
+      "platform": "Steam"
+    },
+    "loop hero.exe": {
+      "name": "Loop Hero",
+      "platform": "Steam"
+    },
+    "loophero.exe": {
+      "name": "Loop Hero",
+      "platform": "Steam"
+    },
+    "manorlords-win64-shipping.exe": {
+      "name": "Manor Lords",
+      "platform": "Steam"
+    },
+    "castlecrashers.exe": {
+      "name": "Castle Crashers",
+      "platform": "Steam"
+    },
+    "battleblocktheater.exe": {
+      "name": "BattleBlock Theater",
+      "platform": "Steam"
+    },
+    "humanfallflat.exe": {
+      "name": "Human: Fall Flat",
+      "platform": "Steam"
+    },
+    "overcooked2.exe": {
+      "name": "Overcooked! 2",
+      "platform": "Steam"
+    },
+    "unraveltwo.exe": {
+      "name": "Unravel Two",
+      "platform": "EA"
+    },
+    "limbo.exe": {
+      "name": "LIMBO",
+      "platform": "Steam"
+    },
+    "inside.exe": {
+      "name": "INSIDE",
+      "platform": "Steam"
+    },
+    "littlenightmares.exe": {
+      "name": "Little Nightmares",
+      "platform": "Steam"
+    },
+    "littlenightmaresii.exe": {
+      "name": "Little Nightmares II",
+      "platform": "Steam"
+    },
+    "sifu-win64-shipping.exe": {
+      "name": "Sifu",
+      "platform": "Steam"
+    },
+    "hifi-rush.exe": {
+      "name": "Hi-Fi RUSH",
+      "platform": "Steam"
+    },
+    "hi-fi-rush.exe": {
+      "name": "Hi-Fi RUSH",
+      "platform": "Steam"
+    },
+    "against the storm.exe": {
+      "name": "Against the Storm",
+      "platform": "Steam"
+    },
+    "timberborn.exe": {
+      "name": "Timberborn",
+      "platform": "Steam"
+    },
+    "shapez.exe": {
+      "name": "shapez",
+      "platform": "Steam"
+    },
+    "shapez 2.exe": {
+      "name": "shapez 2",
+      "platform": "Steam"
+    },
+    "minimetro.exe": {
+      "name": "Mini Metro",
+      "platform": "Steam"
+    },
+    "minimotorways.exe": {
+      "name": "Mini Motorways",
+      "platform": "Steam"
+    },
+    "unturned.exe": {
+      "name": "Unturned",
+      "platform": "Steam"
+    },
+    "mindustry.exe": {
+      "name": "Mindustry",
+      "platform": "Standalone"
+    },
+    "cave story+.exe": {
+      "name": "Cave Story+",
+      "platform": "Steam"
+    },
+    "spelunky.exe": {
+      "name": "Spelunky",
+      "platform": "Steam"
+    },
+    "spelunky2.exe": {
+      "name": "Spelunky 2",
+      "platform": "Steam"
+    },
+    "rogue legacy 2.exe": {
+      "name": "Rogue Legacy 2",
+      "platform": "Steam"
+    },
+    "skul.exe": {
+      "name": "Skul: The Hero Slayer",
+      "platform": "Steam"
+    },
+    "curse of the dead gods.exe": {
+      "name": "Curse of the Dead Gods",
+      "platform": "Steam"
+    },
+    "myfriendpedro.exe": {
+      "name": "My Friend Pedro",
+      "platform": "Steam"
+    },
+    "gunfire reborn.exe": {
+      "name": "Gunfire Reborn",
+      "platform": "Steam"
+    },
+    "deep rock galactic survivor.exe": {
+      "name": "Deep Rock Galactic: Survivor",
+      "platform": "Steam"
+    },
+    "drg survivor.exe": {
+      "name": "Deep Rock Galactic: Survivor",
+      "platform": "Steam"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "tracking_enabled": true,
+  "poll_interval_seconds": 2.0,
+  "flush_interval_seconds": 30.0,
+  "idle_threshold_seconds": 300,
+  "sleep_gap_threshold_seconds": 20.0,
+  "theme": "dark",
+  "minimize_to_tray": true,
+  "start_minimized": false,
+  "launch_on_startup": false,
+  "data_dir": "",
+  "cycle_length_days": 30,
+  "ignore_system_processes": true,
+  "ignored_exes": [],
+  "only_track_listed_apps": true
+}

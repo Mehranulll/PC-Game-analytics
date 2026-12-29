@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build outputs
+build/
+dist/
+dist_new/
+
+# Local runtime data & logs (never commit personal activity!)
+data/daily/*.json
+data/daily/*.bak
+data/applications/*.json
+data/applications/*.bak
+data/reports/*.json
+data/reports/*.bak
+data/logs/
+data/cycle_state.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.corrupt.*.json
+*.tmp
